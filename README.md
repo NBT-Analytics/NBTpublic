@@ -1,4 +1,16 @@
-#The Neurophysiological Biomarker Toolbox
+# The Neurophysiological Biomarker Toolbox (NBT)
+
+**Status (December 2026): NBT is no longer maintained.** The code was last changed in March 2017 and may not run unchanged in current MATLAB. The former website nbtwiki.net is offline; NBT's documentation and tutorials now live at **https://www.poil.dk/software/nbt/**.
+
+**Use today**
+- **MATLAB:** [nbt-algorithms](https://github.com/simon-shlomo/nbt-algorithms) ([doi:10.5281/zenodo.24889906](https://doi.org/10.5281/zenodo.24889906)): NBT's DFA, FIR band-pass filter and amplitude envelope as a small library without toolboxes.
+- **Python:** [crosci](https://github.com/Critical-Brain-Dynamics/crosci) for DFA.
+
+**Cite:** Hardstone R, Poil SS, Schiavone G, Jansen R, Nikulin VV, Mansvelder HD, Linkenkaer-Hansen K (2012) Detrended fluctuation analysis: a scale-free view on neuronal oscillations. *Front Physiol* 3:450. [doi:10.3389/fphys.2012.00450](https://doi.org/10.3389/fphys.2012.00450). Research Resource Identifier: RRID:SCR_009612.
+
+---
+
+## Original README (2015, kept for the record)
 
 The Neurophysiological Biomarker Toolbox (NBT) is an open source Matlab toolbox for the computation and integration of neurophysiological biomarkers. NBT offers a pipeline from data storage to statistics including artefact rejection, signal visualization, biomarker computation, and statistical testing. NBT allows for easy implementation of new biomarkers, and incorporates an online wiki (http://www.nbtwiki.net) that facilitates collaboration among NBT users including extensive help and tutorials. The standardised way of data storage and analysis that NBT proposes will allow different research projects to merge, compare or share their data and biomarker algorithms.
 
